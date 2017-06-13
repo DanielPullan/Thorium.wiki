@@ -24,6 +24,6 @@ Once the SD card has been written to, in File Explorer you'll see "boot". Make a
 
 Once you've done that, put it into your Pi, make sure the Pi has power, internet, a monitor and a keyboard.
 
-On the first boot, the SD card will fill out to take up the entire SD card. On the second, PiBakery will install python3 for you. After PiBakery is finished, run the command `sudo python3 install.py' and let it do it's thing. When the command has finished, do it again. When that finishes, do it again. After that, it should be ready for deployment.
+On the first boot, the SD card will fill out to take up the entire SD card. On the second, PiBakery will install python3 for you. After PiBakery is finished, run the command `sudo python3 install.py` and let it do it's thing. When the command has finished, do it again. When that finishes, do it again. After that, it should be ready for deployment.
 
 The Pi will restart a couple of times, just login and carry on when that happens.
