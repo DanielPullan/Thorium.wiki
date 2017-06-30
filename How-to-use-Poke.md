@@ -1,4 +1,4 @@
-To use poke, just run "sudo python3 poke.py"
+To use poke, just run "python3 poke.py"
 
 What will happen is that it will make a request from all the Pi's. If the Pi is up, you will see it's hostname, ip address and "200".
 
